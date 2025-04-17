@@ -1,0 +1,8 @@
+thisIsYaml:
+  - thisIsAList
+  - thisIsAnotherList
+  - thisIsAThirdList
+
+alsoYaml: true
+
+and-more-yaml: YES!

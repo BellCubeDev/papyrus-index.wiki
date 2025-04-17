@@ -1,0 +1,20 @@
+<test>
+    <name>Test Name</name>
+    <description>Test Description</description>
+    <testcase>
+        <name>Test Case Name</name>
+        <description>Test Case Description</description>
+        <steps>
+            <step>Step 1</step>
+            <step>Step 2</step>
+        </steps>
+        <expectedresult>Expected Result</expectedresult>
+        <actualresult>Actual Result</actualresult>
+        <status>Passed</status>
+        <comments>Test Case Comments</comments>
+        <attachments>
+            <attachment>Attachment 1</attachment>
+            <attachment>Attachment 2</attachment>
+        </attachments>
+    </testcase>
+</test>
